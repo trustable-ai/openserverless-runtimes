@@ -38,7 +38,13 @@ nltk
 langdetect
 
 psycopg[binary]
-pymilvus
+# minimums that keep orjson out (advisories without a fixed version): these
+# releases drop it, or use the meteorjson fork instead
+pymilvus>=3.0.5
+langgraph-sdk>=0.4.16
+langsmith>=0.16.11
+# fixes GHSA-45c3-73f7-pv4m and GHSA-vvf4-9x63-8xvv
+dnspython>=2.9.2
 
 # databases: MySQL, Oracle (thin mode, no client libraries) and SQL Server
 # python-tds is used because pymssql is LGPL; it needs pyOpenSSL for TLS
